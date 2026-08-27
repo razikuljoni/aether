@@ -1,0 +1,25 @@
+{
+  "name": "@aether/shared",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tokens.css": "./dist/tokens.css",
+    "./dist/tokens.css": "./dist/tokens.css",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsc && mkdir -p dist && cp src/tokens.css dist/tokens.css"
+  },
+  "dependencies": {
+    "zustand": "^4.5.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

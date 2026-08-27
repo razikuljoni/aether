@@ -1,0 +1,12 @@
+{
+  "name": "aether-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel run dev",
+    "build": "pnpm --filter @aether/shared build && pnpm --filter \"./remote-*\" build && pnpm --filter @aether/host build",
+    "preview": "pnpm --parallel run preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
