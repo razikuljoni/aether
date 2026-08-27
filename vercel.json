@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "pnpm --filter @aether/shared build && pnpm --filter \"./remote-*\" build && pnpm --filter @aether/host build",
+  "outputDirectory": "host/dist",
+  "framework": "vite"
+}
